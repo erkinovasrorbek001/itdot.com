@@ -1,0 +1,76 @@
+.Cards__title{
+    font-family: 'Dancing Script';
+    font-weight: 600 !important
+}
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Cedarville+Cursive&family=Dancing+Script:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mozilla+Headline:wght@200..700&family=Noto+Sans+JP:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&family=Unbounded:wght@200..900&display=swap');
+/* Asosiy quti */
+.fancy-border-box {
+ position: relative;
+  z-index: 0;
+  overflow: hidden;
+}
+
+/* Dark mode uchun faollashadi */
+.dark .fancy-border-box::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(90deg,   black, rgb(4, 4, 87) , green);
+  background-size: 300% 300%;
+  z-index: -1;
+  background-color: #121212f6;
+  border-radius: 12px;
+  animation: borderMove 6s linear infinite;
+}
+.dark .fancy-border-box::after {
+    background:#1e1d1d;
+}
+/* Qutining o‘zining fonini ko‘rsatish uchun maska */
+.fancy-border-box::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  right: 2px;
+  bottom: 2px;
+  border-radius: 8px;
+  z-index: -1;
+  
+}
+
+/* Animatsiya — ranglar har xil yo‘nalishda oqadi */
+@keyframes borderMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  25% {
+    background-position: 50% 0%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  75% {
+    background-position: 50% 100%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+ .fancy-border-box::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  right: 2px;
+  bottom: 2px;
+ background-color: #fff;
+ border: 1px solid gray;
+  border-radius: 8px;
+  z-index: -1;
+}
+.Cards__prise{
+    font-family: 'Dancing Script';
+}
